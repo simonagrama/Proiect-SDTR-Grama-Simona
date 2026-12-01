@@ -1,0 +1,15 @@
+../Core/Src/main.c:62:17:compute_pwm_with_hysteresis	40	static
+../Core/Src/main.c:114:13:can1_init_filter_and_start	56	static
+../Core/Src/main.c:136:6:HAL_CAN_RxFifo0MsgPendingCallback	64	static,ignoring_inline_asm
+../Core/Src/main.c:194:5:main	56	static
+../Core/Src/main.c:296:6:SystemClock_Config	88	static
+../Core/Src/main.c:344:13:MX_ADC1_Init	24	static
+../Core/Src/main.c:396:13:MX_CAN1_Init	8	static
+../Core/Src/main.c:433:13:MX_TIM2_Init	32	static
+../Core/Src/main.c:476:13:MX_DMA_Init	16	static
+../Core/Src/main.c:494:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:522:6:StartTempTask	32	static
+../Core/Src/main.c:538:6:StartFanTask	32	static
+../Core/Src/main.c:567:6:StartCanTask	72	static
+../Core/Src/main.c:620:6:StartDefaultTask	16	static
+../Core/Src/main.c:635:6:Error_Handler	4	static,ignoring_inline_asm

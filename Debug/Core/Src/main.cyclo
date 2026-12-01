@@ -1,0 +1,15 @@
+../Core/Src/main.c:62:17:compute_pwm_with_hysteresis	6
+../Core/Src/main.c:114:13:can1_init_filter_and_start	3
+../Core/Src/main.c:136:6:HAL_CAN_RxFifo0MsgPendingCallback	10
+../Core/Src/main.c:194:5:main	2
+../Core/Src/main.c:296:6:SystemClock_Config	3
+../Core/Src/main.c:344:13:MX_ADC1_Init	3
+../Core/Src/main.c:396:13:MX_CAN1_Init	2
+../Core/Src/main.c:433:13:MX_TIM2_Init	4
+../Core/Src/main.c:476:13:MX_DMA_Init	1
+../Core/Src/main.c:494:13:MX_GPIO_Init	1
+../Core/Src/main.c:522:6:StartTempTask	3
+../Core/Src/main.c:538:6:StartFanTask	6
+../Core/Src/main.c:567:6:StartCanTask	4
+../Core/Src/main.c:620:6:StartDefaultTask	1
+../Core/Src/main.c:635:6:Error_Handler	1
